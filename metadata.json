@@ -1,0 +1,6 @@
+{
+  "name": "Minecraft",
+  "description": "A 3D Minecraft clone built with Three.js featuring procedural terrain, physical collision, block building, inventory, and local world saves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
